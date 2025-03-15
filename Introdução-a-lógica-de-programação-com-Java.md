@@ -15,3 +15,7 @@ Lógica Orientada a Objetos: Classes, objetos, herança, encapsulamento e polimo
 Java exige atenção à sintaxe (como ponto e vírgula ; e chaves {}) e à estrutura básica de um programa.
 
 Dominar a lógica em Java envolve praticar a decomposição de problemas em etapas e traduzi-las para código, utilizando ferramentas como IDEs (Eclipse, IntelliJ) e testes constantes. Com clareza lógica e compreensão dos conceitos básicos, é possível evoluir para projetos mais complexos.
+
+# Visão Geral
+
+A lógica de programação é a habilidade de pensar de forma estruturada para resolver problemas por meio de algoritmos. Em Java, uma das linguagens mais populares e versáteis, essa lógica é aplicada seguindo princípios de orientação a objetos e sintaxe rigorosa. Este guia aborda os conceitos essenciais para dominar a lógica em Java, desde fundamentos até práticas avançadas.
